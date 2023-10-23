@@ -1,10 +1,10 @@
-##Introduction##
+## Introduction
 
 Java program is universal and applicable to most operating systems, but if someone intends to create a native executable binary file for certain operation system, is that possible?  
   
 The answer is yes. Here is the instruction to create an executable program for Linux with `.run` as its extension name.
 
-###Instruction###
+### Instruction
 
 This instruction fully tested under Ubuntu 14.04 LTS 64-bit, Java 1.8.0_25 64-bit. If any error has been found, feel free to report to [Issues](https://github.com/maynooth/CS210/issues).  
 1. Create a text file use your favorite text editor (In this case it is gedit) and type these code below:
